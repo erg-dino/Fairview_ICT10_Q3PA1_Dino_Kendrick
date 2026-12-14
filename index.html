@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>School Canteen</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            background-color: #eeeaff;
+            font-family: Arial;
+        }
+
+        .container {
+            background: white;
+            max-width: 450px;
+            margin: 80px auto;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #7564bd;
+        }
+
+        input {
+            display: block;
+            box-sizing: border-box;
+            width: 100%;
+            margin: 8px 0 16px;
+            padding: 10px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #7564bd;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>School Canteen</h1>
+        <p>Canteen Price Calculator</p>
+
+        <hr>
+
+        <label for="price">Item Price (₱)</label>
+        <input id="price" type="text" placeholder="Enter price">
+
+        <label for="quantity">Quantity</label>
+        <input id="quantity" type="text" placeholder="Enter quantity">
+
+        <button py-click="calculate_total">Calculate Total</button>
+        <h2 id="total">Final Total: ₱0.00</h2>
+    </main>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
